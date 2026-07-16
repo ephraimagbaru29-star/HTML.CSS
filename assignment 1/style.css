@@ -1,0 +1,39 @@
+body{
+    justify-content: center;
+    
+}
+.container{
+    align: center;
+    justify-content: center;
+    margin-left: 40%;
+    margin-right: 40%;
+    padding: 40px;
+    
+}
+
+.btn{
+    background-color: #f50303;
+    text-align: center;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    align-items: center;
+}
+
+#button{
+    background-color: #209c0f;
+    border-radius: 5px;
+    color: #fff;
+    border: none;
+    align-items: center;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+}
